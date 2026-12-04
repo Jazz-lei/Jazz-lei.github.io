@@ -73,6 +73,50 @@ window.SONGS=[
     'Am7', 'E7b9', 'Am7', 'Am7', 'Eb7', 'Eb7', 'D7sus4', 'D7b9',
     'Gmaj7', 'Gmaj7', 'Bbm7', 'Eb7', 'Gmaj7', 'Gmaj7', 'Bm7', 'E7b9',
     'Am7', 'E7b9', 'Am7', 'Cm6', 'Bm7 Bbdim7', 'Am7 D7', 'G6', 'Am7 D7' ] },
+  { id:'yardbird-suite', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'Yardbird Suite', name:'Yardbird Suite', key:'C', bars:[
+    'C6', 'Fm7 Bb7', 'C7 Bb7', 'A7', 'D7', 'G7', 'Em7 A7', 'Dm7 G7',
+    'C6', 'Fm7 Bb7', 'C7 Bb7', 'A7', 'D7', 'G7', 'C6', 'F#m7b5 B7b9',
+    'Em7', 'F#m7b5 B7b9', 'Em7', 'A7', 'Dm7', 'Em7b5 A7', 'D7', 'Dm7 G7',
+    'C6', 'Fm7 Bb7', 'C7 Bb7', 'A7', 'D7', 'G7', 'C6', 'Dm7 G7' ] },
+  { id:'confirmation', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'Confirmation', name:'Confirmation', key:'F', bars:[
+    'Fmaj7', 'Em7b5 A7b9', 'Dm7 G7', 'Cm7 F7', 'Bb7', 'Am7 D7', 'G7', 'C7b9',
+    'Fmaj7', 'Em7b5 A7b9', 'Dm7 G7', 'Cm7 F7', 'Bb7', 'Am7 D7', 'Gm7 C7', 'Fmaj7',
+    'Cm7', 'F7', 'Bbmaj7', 'Bbmaj7', 'Ebm7', 'Ab7', 'Dbmaj7', 'Gm7 C7alt',
+    'Fmaj7', 'Em7b5 A7b9', 'Dm7 G7', 'Cm7 F7', 'Bb7', 'Am7 D7', 'Gm7 C7', 'Fmaj7 C7' ] },
+  { id:'all-the-things-you-are', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'All the Things You Are', name:'All the Things You Are', key:'Ab', bars:[
+    'Fm7', 'Bbm7', 'Eb7', 'Abmaj7', 'Dbmaj7', 'Dm7 G7!', 'Cmaj7', 'Cmaj7',
+    'Cm7', 'Fm7', 'Bb7', 'Ebmaj7', 'Abmaj7', 'Am7 D7', 'Gmaj7', 'Gmaj7',
+    'Am7', 'D7', 'Gmaj7', 'Gmaj7', 'F#m7b5', 'B7b9', 'Emaj7', 'C7b13',
+    'Fm7', 'Bbm7', 'Eb7', 'Abmaj7', 'Dbmaj7', 'DbmMaj7', 'Cm7', 'Bdim7',
+    'Bbm7', 'Eb7', 'Abmaj7', 'Gm7b5 C7b9' ] },
+  { id:'there-will-never-be-another-you', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'There Will Never Be Another You', name:'There Will Never Be Another You', key:'Eb', bars:[
+    'Ebmaj7', 'Ebmaj7', 'Dm7b5', 'G7b9', 'Cm7', 'Cm7', 'Bbm7', 'Eb7',
+    'Abmaj7', 'Db7#11', 'Ebmaj7', 'Cm7', 'F7', 'F7', 'Fm7', 'Bb7',
+    'Ebmaj7', 'Ebmaj7', 'Dm7b5', 'G7b9', 'Cm7', 'Cm7', 'Bbm7', 'Eb7',
+    'Abmaj7', 'Db7#11', 'Ebmaj7', 'Am7b5 D7', 'Ebmaj7 Ab7', 'Gm7 C7', 'Fm7 Bb7', 'Eb6 Bb7' ] },
+  { id:'tune-up', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'Tune Up', name:'Tune Up', key:'D', bars:[
+    'Em7', 'A7', 'Dmaj7', 'Dmaj7', 'Dm7', 'G7', 'Cmaj7', 'Cmaj7', 'Cm7', 'F7', 'Bbmaj7', 'Gm7', 'Em7', 'F7', 'Bbmaj7', 'A7',
+    'Em7', 'A7', 'Dmaj7', 'Dmaj7', 'Dm7', 'G7', 'Cmaj7', 'Cmaj7', 'Cm7', 'F7', 'Bbmaj7', 'Gm7', 'Em7', 'A7', 'Dmaj7', 'Dmaj7' ] },
+  { id:'solar', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'Solar', name:'Solar', key:'Cm', bars:[
+    'Cm6', 'Cm6', 'Gm7', 'C7!', 'Fmaj7', 'Fmaj7', 'Fm7', 'Bb7', 'Ebmaj7', 'Ebm7 Ab7', 'Dbmaj7', 'Dm7b5 G7b9' ] },
+  { id:'lady-bird', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'Lady Bird', name:'Lady Bird', key:'C', bars:[
+    'Cmaj7', 'Cmaj7', 'Fm7', 'Bb7', 'Cmaj7', 'Cmaj7', 'Bbm7', 'Eb7',
+    'Abmaj7', 'Abmaj7', 'Am7', 'D7', 'Dm7', 'G7', 'Cmaj7 Ebmaj7', 'Abmaj7 Dbmaj7' ] },
+  { id:'what-is-this-thing-called-love', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'What Is This Thing Called Love', name:'What Is This Thing Called Love', key:'C', bars:[
+    'Gm7b5', 'C7b9', 'Fm6', 'Fm6', 'Dm7b5', 'G7#5', 'Cmaj7', 'Cmaj7',
+    'Gm7b5', 'C7b9', 'Fm6', 'Fm6', 'Dm7b5', 'G7#5', 'Cmaj7', 'Cmaj7',
+    'Cm7', 'F7', 'Bbmaj7', 'Bbmaj7', 'Ab7', 'Ab7', 'Dm7b5', 'G7',
+    'Gm7b5', 'C7b9', 'Fm6', 'Fm6', 'Dm7b5', 'G7#5', 'Cmaj7', 'Cmaj7' ] },
+  { id:'just-friends', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'Just Friends', name:'Just Friends', key:'G', bars:[
+    'Cmaj7', 'Cmaj7', 'Cm7', 'F7', 'Gmaj7', 'Gmaj7', 'Bbm7', 'Eb7',
+    'Am7', 'D7', 'Gmaj7', 'Em7', 'A7', 'A7', 'Am7 D7', 'Dm7 G7',
+    'Cmaj7', 'Cmaj7', 'Cm7', 'F7', 'Gmaj7', 'Gmaj7', 'Bbm7', 'Eb7',
+    'Am7', 'D7', 'F#m7b5 B7b9', 'Em7', 'A7', 'Am7 D7', 'G6', 'Dm7 G7' ] },
+  { id:'satin-doll', methods:['bebop','chordtone','arpeggio','enclosure','combo','lick','parker','garland'], title:'Satin Doll', name:'Satin Doll', key:'C', bars:[
+    'Dm7 G7', 'Dm7 G7', 'Em7 A7', 'Em7 A7', 'Am7 D7', 'Abm7 Db7', 'Cmaj7 F7', 'Em7 A7',
+    'Dm7 G7', 'Dm7 G7', 'Em7 A7', 'Em7 A7', 'Am7 D7', 'Abm7 Db7', 'Cmaj7', 'Cmaj7',
+    'Gm7 C7', 'Gm7 C7', 'Fmaj7', 'Fmaj7', 'Am7 D7', 'Am7 D7', 'G7', 'G7',
+    'Dm7 G7', 'Dm7 G7', 'Em7 A7', 'Em7 A7', 'Am7 D7', 'Abm7 Db7', 'Cmaj7 F7', 'Em7 A7' ] },
 ];
 
 /* ===== 가이드북 (Gumroad 판매 PDF) =====
